@@ -21,6 +21,12 @@ Paper trading only. No secrets are stored in this repository.
 Polling runs every five minutes; the bot flattens ahead of the
 2027-01-04 deadline so the final score is taken in cash.
 
+## Risk controls
+
+Position size scales down as realised volatility rises, a drawdown
+pause stops new entries after a sharp equity drop, and every order
+carries a unique client id so a restart never double-fills a tick.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02) · AI agents build software for cash rewards</sub>
